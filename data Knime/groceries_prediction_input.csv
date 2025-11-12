@@ -1,0 +1,4 @@
+Transaction_ID,Customer_ID,Date_Time,Item,Quantity,Age,Gender,Price,Total,Store_Location
+37111,550,2023-04-15 22:18:15,Eggs,10,31,Male,3000,30000,Can Tho
+37111,550,2023-04-15 22:18:15,Coffee,2,31,Male,60000,120000,Can Tho
+37111,550,2023-04-15 22:18:15,Chocolate,3,31,Male,20000,60000,Can Tho

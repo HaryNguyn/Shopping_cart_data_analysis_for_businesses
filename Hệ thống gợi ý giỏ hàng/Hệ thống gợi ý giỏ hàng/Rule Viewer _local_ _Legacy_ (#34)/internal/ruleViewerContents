@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="ruleViewerContents">
+    <entry key="nrOfRules" type="xint" value="2"/>
+    <config key="rule[0]">
+        <entry key="ConsequentAttribute" type="xstring" value="Predicted_Item"/>
+        <entry key="ConsequentValue" type="xstring" value="Milk"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="3"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+            <entry key="1" type="xstring" value="Coffee"/>
+            <entry key="2" type="xstring" value="Chocolate"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="3"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+            <entry key="2" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="3"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+            <entry key="1" type="xstring" value="Coffee"/>
+            <entry key="2" type="xstring" value="Chocolate"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule44_Row0"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.2601562499999999"/>
+            <entry key="PCons" type="xdouble" value="25.490301724137932"/>
+            <entry key="PJoint" type="xdouble" value="16.21228448275862"/>
+        </config>
+    </config>
+    <config key="rule[1]">
+        <entry key="ConsequentAttribute" type="xstring" value="Predicted_Item"/>
+        <entry key="ConsequentValue" type="xstring" value="Bread"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="3"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+            <entry key="1" type="xstring" value="Coffee"/>
+            <entry key="2" type="xstring" value="Chocolate"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="3"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+            <entry key="2" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="3"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+            <entry key="1" type="xstring" value="Coffee"/>
+            <entry key="2" type="xstring" value="Chocolate"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule42_Row0"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.2601562499999999"/>
+            <entry key="PCons" type="xdouble" value="23.976293103448278"/>
+            <entry key="PJoint" type="xdouble" value="16.023706896551722"/>
+        </config>
+    </config>
+</config>

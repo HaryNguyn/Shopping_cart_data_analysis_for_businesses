@@ -1,0 +1,1789 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="ruleViewerContents">
+    <entry key="nrOfRules" type="xint" value="45"/>
+    <config key="rule[0]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Detergent"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule0"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.1355603448275862"/>
+            <entry key="PCons" type="xdouble" value="0.20078125000000002"/>
+            <entry key="PJoint" type="xdouble" value="0.12332974137931034"/>
+        </config>
+    </config>
+    <config key="rule[1]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Soap"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Detergent"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule1"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.13642241379310344"/>
+            <entry key="PCons" type="xdouble" value="0.21085668103448277"/>
+            <entry key="PJoint" type="xdouble" value="0.12332974137931034"/>
+        </config>
+    </config>
+    <config key="rule[2]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Tissue"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Detergent"/>
+            <entry key="1" type="xstring" value="Soap"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule2"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.13386314655172413"/>
+            <entry key="PCons" type="xdouble" value="0.23168103448275862"/>
+            <entry key="PJoint" type="xdouble" value="0.12332974137931034"/>
+        </config>
+    </config>
+    <config key="rule[3]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Pasta"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Cooking Oil"/>
+            <entry key="1" type="xstring" value="Cheese"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule3"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.13550646551724138"/>
+            <entry key="PCons" type="xdouble" value="0.20638469827586206"/>
+            <entry key="PJoint" type="xdouble" value="0.12524245689655172"/>
+        </config>
+    </config>
+    <config key="rule[4]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cheese"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Cooking Oil"/>
+            <entry key="1" type="xstring" value="Pasta"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule4"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.1423491379310345"/>
+            <entry key="PCons" type="xdouble" value="0.2172144396551724"/>
+            <entry key="PJoint" type="xdouble" value="0.12524245689655172"/>
+        </config>
+    </config>
+    <config key="rule[5]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cooking Oil"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Pasta"/>
+            <entry key="1" type="xstring" value="Cheese"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule5"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.13642241379310344"/>
+            <entry key="PCons" type="xdouble" value="0.23049568965517242"/>
+            <entry key="PJoint" type="xdouble" value="0.12524245689655172"/>
+        </config>
+    </config>
+    <config key="rule[6]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Chips"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Cookies"/>
+            <entry key="1" type="xstring" value="Soda"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule6"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.13782327586206897"/>
+            <entry key="PCons" type="xdouble" value="0.20212823275862069"/>
+            <entry key="PJoint" type="xdouble" value="0.12532327586206896"/>
+        </config>
+    </config>
+    <config key="rule[7]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cookies"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Chips"/>
+            <entry key="1" type="xstring" value="Soda"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule7"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.13529094827586208"/>
+            <entry key="PCons" type="xdouble" value="0.22623922413793104"/>
+            <entry key="PJoint" type="xdouble" value="0.12532327586206896"/>
+        </config>
+    </config>
+    <config key="rule[8]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Soda"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Chips"/>
+            <entry key="1" type="xstring" value="Cookies"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule8"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.13755387931034482"/>
+            <entry key="PCons" type="xdouble" value="0.20320581896551723"/>
+            <entry key="PJoint" type="xdouble" value="0.12532327586206896"/>
+        </config>
+    </config>
+    <config key="rule[9]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Rice"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Vegetables"/>
+            <entry key="1" type="xstring" value="Chicken"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule9"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.14873383620689656"/>
+            <entry key="PCons" type="xdouble" value="0.2443696120689655"/>
+            <entry key="PJoint" type="xdouble" value="0.13283943965517242"/>
+        </config>
+    </config>
+    <config key="rule[10]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Chicken"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Vegetables"/>
+            <entry key="1" type="xstring" value="Rice"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule10"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.15202047413793104"/>
+            <entry key="PCons" type="xdouble" value="0.22114762931034482"/>
+            <entry key="PJoint" type="xdouble" value="0.13283943965517242"/>
+        </config>
+    </config>
+    <config key="rule[11]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Vegetables"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Chicken"/>
+            <entry key="1" type="xstring" value="Rice"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule11"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.15029633620689656"/>
+            <entry key="PCons" type="xdouble" value="0.2264008620689655"/>
+            <entry key="PJoint" type="xdouble" value="0.13283943965517242"/>
+        </config>
+    </config>
+    <config key="rule[12]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Detergent"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Soap"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule12"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.21085668103448277"/>
+            <entry key="PCons" type="xdouble" value="0.20078125"/>
+            <entry key="PJoint" type="xdouble" value="0.13386314655172413"/>
+        </config>
+    </config>
+    <config key="rule[13]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Soap"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Detergent"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule13"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.20078125"/>
+            <entry key="PCons" type="xdouble" value="0.21085668103448277"/>
+            <entry key="PJoint" type="xdouble" value="0.13386314655172413"/>
+        </config>
+    </config>
+    <config key="rule[14]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Chips"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Soda"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule14"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.20320581896551723"/>
+            <entry key="PCons" type="xdouble" value="0.20212823275862069"/>
+            <entry key="PJoint" type="xdouble" value="0.13529094827586208"/>
+        </config>
+    </config>
+    <config key="rule[15]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Soda"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Chips"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule15"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.20212823275862066"/>
+            <entry key="PCons" type="xdouble" value="0.20320581896551723"/>
+            <entry key="PJoint" type="xdouble" value="0.13529094827586208"/>
+        </config>
+    </config>
+    <config key="rule[16]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cheese"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Cooking Oil"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule16"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.23049568965517242"/>
+            <entry key="PCons" type="xdouble" value="0.21721443965517243"/>
+            <entry key="PJoint" type="xdouble" value="0.13550646551724138"/>
+        </config>
+    </config>
+    <config key="rule[17]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cooking Oil"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Cheese"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule17"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.21721443965517243"/>
+            <entry key="PCons" type="xdouble" value="0.23049568965517242"/>
+            <entry key="PJoint" type="xdouble" value="0.13550646551724138"/>
+        </config>
+    </config>
+    <config key="rule[18]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Soap"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule18"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.23168103448275862"/>
+            <entry key="PCons" type="xdouble" value="0.21085668103448277"/>
+            <entry key="PJoint" type="xdouble" value="0.1355603448275862"/>
+        </config>
+    </config>
+    <config key="rule[19]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Tissue"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Soap"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule19"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.21085668103448277"/>
+            <entry key="PCons" type="xdouble" value="0.23168103448275862"/>
+            <entry key="PJoint" type="xdouble" value="0.1355603448275862"/>
+        </config>
+    </config>
+    <config key="rule[20]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Pasta"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Cheese"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule20"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.21721443965517245"/>
+            <entry key="PCons" type="xdouble" value="0.20638469827586206"/>
+            <entry key="PJoint" type="xdouble" value="0.13642241379310344"/>
+        </config>
+    </config>
+    <config key="rule[21]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cheese"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Pasta"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule21"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.20638469827586206"/>
+            <entry key="PCons" type="xdouble" value="0.21721443965517243"/>
+            <entry key="PJoint" type="xdouble" value="0.13642241379310344"/>
+        </config>
+    </config>
+    <config key="rule[22]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Detergent"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule22"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.23168103448275862"/>
+            <entry key="PCons" type="xdouble" value="0.20078125"/>
+            <entry key="PJoint" type="xdouble" value="0.13642241379310344"/>
+        </config>
+    </config>
+    <config key="rule[23]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Tissue"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Detergent"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule23"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.20078125"/>
+            <entry key="PCons" type="xdouble" value="0.23168103448275862"/>
+            <entry key="PJoint" type="xdouble" value="0.13642241379310344"/>
+        </config>
+    </config>
+    <config key="rule[24]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Eggs"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Milk"/>
+            <entry key="1" type="xstring" value="Bread"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule24"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.15536099137931034"/>
+            <entry key="PCons" type="xdouble" value="0.26015625"/>
+            <entry key="PJoint" type="xdouble" value="0.13706896551724138"/>
+        </config>
+    </config>
+    <config key="rule[25]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Milk"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+            <entry key="1" type="xstring" value="Bread"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule25"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.16023706896551723"/>
+            <entry key="PCons" type="xdouble" value="0.2549030172413793"/>
+            <entry key="PJoint" type="xdouble" value="0.13706896551724138"/>
+        </config>
+    </config>
+    <config key="rule[26]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Bread"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+            <entry key="1" type="xstring" value="Milk"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="2"/>
+            <entry key="0" type="xstring" value="present"/>
+            <entry key="1" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule26"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.1621228448275862"/>
+            <entry key="PCons" type="xdouble" value="0.23976293103448276"/>
+            <entry key="PJoint" type="xdouble" value="0.13706896551724138"/>
+        </config>
+    </config>
+    <config key="rule[27]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Chips"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Cookies"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule27"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.22623922413793104"/>
+            <entry key="PCons" type="xdouble" value="0.20212823275862069"/>
+            <entry key="PJoint" type="xdouble" value="0.13755387931034482"/>
+        </config>
+    </config>
+    <config key="rule[28]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cookies"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Chips"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule28"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.20212823275862069"/>
+            <entry key="PCons" type="xdouble" value="0.22623922413793107"/>
+            <entry key="PJoint" type="xdouble" value="0.13755387931034482"/>
+        </config>
+    </config>
+    <config key="rule[29]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cookies"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Soda"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule29"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.20320581896551723"/>
+            <entry key="PCons" type="xdouble" value="0.22623922413793104"/>
+            <entry key="PJoint" type="xdouble" value="0.13782327586206897"/>
+        </config>
+    </config>
+    <config key="rule[30]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Soda"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Cookies"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule30"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.22623922413793104"/>
+            <entry key="PCons" type="xdouble" value="0.20320581896551723"/>
+            <entry key="PJoint" type="xdouble" value="0.13782327586206897"/>
+        </config>
+    </config>
+    <config key="rule[31]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Pasta"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Cooking Oil"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule31"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.23049568965517242"/>
+            <entry key="PCons" type="xdouble" value="0.20638469827586206"/>
+            <entry key="PJoint" type="xdouble" value="0.1423491379310345"/>
+        </config>
+    </config>
+    <config key="rule[32]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Cooking Oil"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Pasta"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule32"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.20638469827586206"/>
+            <entry key="PCons" type="xdouble" value="0.23049568965517242"/>
+            <entry key="PJoint" type="xdouble" value="0.1423491379310345"/>
+        </config>
+    </config>
+    <config key="rule[33]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Chicken"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Vegetables"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule33"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.22640086206896548"/>
+            <entry key="PCons" type="xdouble" value="0.22114762931034482"/>
+            <entry key="PJoint" type="xdouble" value="0.14873383620689656"/>
+        </config>
+    </config>
+    <config key="rule[34]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Vegetables"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Chicken"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule34"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.2211476293103448"/>
+            <entry key="PCons" type="xdouble" value="0.22640086206896548"/>
+            <entry key="PJoint" type="xdouble" value="0.14873383620689656"/>
+        </config>
+    </config>
+    <config key="rule[35]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Rice"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Chicken"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule35"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.2211476293103448"/>
+            <entry key="PCons" type="xdouble" value="0.24436961206896554"/>
+            <entry key="PJoint" type="xdouble" value="0.15029633620689656"/>
+        </config>
+    </config>
+    <config key="rule[36]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Chicken"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Rice"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule36"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.2443696120689655"/>
+            <entry key="PCons" type="xdouble" value="0.22114762931034482"/>
+            <entry key="PJoint" type="xdouble" value="0.15029633620689656"/>
+        </config>
+    </config>
+    <config key="rule[37]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Rice"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Vegetables"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule37"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.2264008620689655"/>
+            <entry key="PCons" type="xdouble" value="0.2443696120689655"/>
+            <entry key="PJoint" type="xdouble" value="0.15202047413793104"/>
+        </config>
+    </config>
+    <config key="rule[38]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Vegetables"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Rice"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule38"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.24436961206896549"/>
+            <entry key="PCons" type="xdouble" value="0.22640086206896554"/>
+            <entry key="PJoint" type="xdouble" value="0.15202047413793104"/>
+        </config>
+    </config>
+    <config key="rule[39]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Milk"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Bread"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule39"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.23976293103448276"/>
+            <entry key="PCons" type="xdouble" value="0.2549030172413793"/>
+            <entry key="PJoint" type="xdouble" value="0.15536099137931034"/>
+        </config>
+    </config>
+    <config key="rule[40]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Bread"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Milk"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule40"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.2549030172413793"/>
+            <entry key="PCons" type="xdouble" value="0.23976293103448276"/>
+            <entry key="PJoint" type="xdouble" value="0.15536099137931034"/>
+        </config>
+    </config>
+    <config key="rule[41]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Eggs"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Bread"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule41"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.23976293103448276"/>
+            <entry key="PCons" type="xdouble" value="0.26015625"/>
+            <entry key="PJoint" type="xdouble" value="0.16023706896551723"/>
+        </config>
+    </config>
+    <config key="rule[42]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Bread"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule42"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.26015625"/>
+            <entry key="PCons" type="xdouble" value="0.23976293103448276"/>
+            <entry key="PJoint" type="xdouble" value="0.16023706896551723"/>
+        </config>
+    </config>
+    <config key="rule[43]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Eggs"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Milk"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule43"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.2549030172413793"/>
+            <entry key="PCons" type="xdouble" value="0.26015625"/>
+            <entry key="PJoint" type="xdouble" value="0.1621228448275862"/>
+        </config>
+    </config>
+    <config key="rule[44]">
+        <entry key="ConsequentAttribute" type="xstring" value="Consequent"/>
+        <entry key="ConsequentValue" type="xstring" value="Milk"/>
+        <config key="AntecedentAttributes">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+        </config>
+        <config key="AntecedentValues">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="present"/>
+        </config>
+        <config key="Attributes">
+            <entry key="array-size" type="xint" value="15"/>
+            <entry key="0" type="xstring" value="Tissue"/>
+            <entry key="1" type="xstring" value="Soap"/>
+            <entry key="2" type="xstring" value="Detergent"/>
+            <entry key="3" type="xstring" value="Cooking Oil"/>
+            <entry key="4" type="xstring" value="Cheese"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Cookies"/>
+            <entry key="7" type="xstring" value="Soda"/>
+            <entry key="8" type="xstring" value="Chips"/>
+            <entry key="9" type="xstring" value="Vegetables"/>
+            <entry key="10" type="xstring" value="Chicken"/>
+            <entry key="11" type="xstring" value="Rice"/>
+            <entry key="12" type="xstring" value="Milk"/>
+            <entry key="13" type="xstring" value="Bread"/>
+            <entry key="14" type="xstring" value="Eggs"/>
+        </config>
+        <entry key="ConsequentColor" type="xint" value="-8355712"/>
+        <entry key="RowKey" type="xstring" value="rule44"/>
+        <entry key="nrOfRuleParams" type="xint" value="1"/>
+        <config key="RuleParams[0]">
+            <entry key="Index" type="xint" value="0"/>
+            <entry key="PAnte" type="xdouble" value="0.26015625"/>
+            <entry key="PCons" type="xdouble" value="0.2549030172413793"/>
+            <entry key="PJoint" type="xdouble" value="0.1621228448275862"/>
+        </config>
+    </config>
+</config>

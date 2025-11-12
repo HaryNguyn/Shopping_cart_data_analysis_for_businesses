@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="spec.xml">
+    <entry key="spec_name" type="xstring" value="default"/>
+    <entry key="number_columns" type="xint" value="3"/>
+    <config key="column_spec_0">
+        <entry key="column_name" type="xstring" value="Transaction_ID"/>
+        <config key="element_names">
+            <entry key="array-size" type="xint" value="0"/>
+        </config>
+        <config key="column_type">
+            <entry key="cell_class" type="xstring" value="org.knime.core.data.def.IntCell"/>
+        </config>
+        <config key="column_domain">
+            <config key="lower_bound">
+                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
+                <config key="org.knime.core.data.def.IntCell">
+                    <entry key="IntCell" type="xint" value="1"/>
+                </config>
+            </config>
+            <config key="upper_bound">
+                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
+                <config key="org.knime.core.data.def.IntCell">
+                    <entry key="IntCell" type="xint" value="37120"/>
+                </config>
+            </config>
+        </config>
+        <config key="column_properties"/>
+        <config key="meta_data"/>
+    </config>
+    <config key="column_spec_1">
+        <entry key="column_name" type="xstring" value="Item"/>
+        <config key="element_names">
+            <entry key="array-size" type="xint" value="0"/>
+        </config>
+        <config key="column_type">
+            <config key="collection_element_type">
+                <entry key="cell_class" type="xstring" value="org.knime.core.data.def.StringCell"/>
+            </config>
+            <entry key="cell_class" type="xstring" value="org.knime.core.data.collection.SetCell"/>
+        </config>
+        <config key="column_domain"/>
+        <config key="column_properties"/>
+        <config key="meta_data"/>
+    </config>
+    <config key="column_spec_2">
+        <entry key="column_name" type="xstring" value="BitVector"/>
+        <config key="element_names">
+            <entry key="array-size" type="xint" value="31"/>
+            <entry key="0" type="xstring" value="Eggs"/>
+            <entry key="1" type="xstring" value="Milk"/>
+            <entry key="2" type="xstring" value="Bread"/>
+            <entry key="3" type="xstring" value="Instant Noodles"/>
+            <entry key="4" type="xstring" value="Chips"/>
+            <entry key="5" type="xstring" value="Pasta"/>
+            <entry key="6" type="xstring" value="Juice"/>
+            <entry key="7" type="xstring" value="Detergent"/>
+            <entry key="8" type="xstring" value="Toothpaste"/>
+            <entry key="9" type="xstring" value="Cleaner"/>
+            <entry key="10" type="xstring" value="Deodorant"/>
+            <entry key="11" type="xstring" value="Chocolate"/>
+            <entry key="12" type="xstring" value="Tea"/>
+            <entry key="13" type="xstring" value="Fish"/>
+            <entry key="14" type="xstring" value="Coffee"/>
+            <entry key="15" type="xstring" value="Soap"/>
+            <entry key="16" type="xstring" value="Cookies"/>
+            <entry key="17" type="xstring" value="Nuts"/>
+            <entry key="18" type="xstring" value="Yogurt"/>
+            <entry key="19" type="xstring" value="Cheese"/>
+            <entry key="20" type="xstring" value="Soda"/>
+            <entry key="21" type="xstring" value="Butter"/>
+            <entry key="22" type="xstring" value="Sugar"/>
+            <entry key="23" type="xstring" value="Water"/>
+            <entry key="24" type="xstring" value="Tissue"/>
+            <entry key="25" type="xstring" value="Cooking Oil"/>
+            <entry key="26" type="xstring" value="Shampoo"/>
+            <entry key="27" type="xstring" value="Rice"/>
+            <entry key="28" type="xstring" value="Chicken"/>
+            <entry key="29" type="xstring" value="Flour"/>
+            <entry key="30" type="xstring" value="Vegetables"/>
+        </config>
+        <config key="column_type">
+            <entry key="cell_class" type="xstring" value="org.knime.core.data.vector.bitvector.DenseBitVectorCell"/>
+        </config>
+        <config key="column_domain"/>
+        <config key="column_properties"/>
+        <config key="meta_data"/>
+    </config>
+</config>
